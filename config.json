@@ -1,0 +1,10 @@
+{
+    "rtmp_host": "192.168.1.169",
+    "rtmp_port": 19351,
+    "stream_key": "live",
+    "http_host": "0.0.0.0",
+    "http_port": 57985,
+    "public_url": "",
+    "token": "random",
+    "ffmpeg_path": "ffmpeg"
+}
